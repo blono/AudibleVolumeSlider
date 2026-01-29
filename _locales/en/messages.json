@@ -1,0 +1,11 @@
+{
+  "extensionName": { "message": "Audible WebPlayer Volume Slider" },
+  "extensionDescription": { "message": "Adds a volume slider (0–100) to Audible Web Player and updates audio.volume." },
+  "volume_aria": { "message": "Volume" },
+  "volume_label": {
+    "message": "Volume $PERCENT$%",
+    "placeholders": {
+      "percent": { "content": "$1", "example": "50" }
+    }
+  }
+}

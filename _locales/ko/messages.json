@@ -1,0 +1,11 @@
+{
+  "extensionName": { "message": "Audible 웹 플레이어 볼륨 슬라이더" },
+  "extensionDescription": { "message": "Audible 웹 플레이어에 볼륨 슬라이더(0–100)를 추가하고 audio.volume을 업데이트합니다." },
+  "volume_aria": { "message": "볼륨" },
+  "volume_label": {
+    "message": "볼륨 $PERCENT$%",
+    "placeholders": {
+      "percent": { "content": "$1", "example": "50" }
+    }
+  }
+}

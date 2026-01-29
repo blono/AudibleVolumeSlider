@@ -1,0 +1,11 @@
+{
+  "extensionName": { "message": "Audible WebPlayer Volume Slider" },
+  "extensionDescription": { "message": "Audible Web プレイヤーに音量スライダー（0–100）を追加し、audio.volume を変更します。" },
+  "volume_aria": { "message": "音量" },
+  "volume_label": {
+    "message": "音量 $PERCENT$%",
+    "placeholders": {
+      "percent": { "content": "$1", "example": "50" }
+    }
+  }
+}

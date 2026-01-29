@@ -1,0 +1,11 @@
+{
+  "extensionName": { "message": "Curseur de volume Audible WebPlayer" },
+  "extensionDescription": { "message": "Ajoute un curseur de volume (0–100) au lecteur Web Audible et met à jour audio.volume." },
+  "volume_aria": { "message": "Volume" },
+  "volume_label": {
+    "message": "Volume $PERCENT$%",
+    "placeholders": {
+      "percent": { "content": "$1", "example": "50" }
+    }
+  }
+}

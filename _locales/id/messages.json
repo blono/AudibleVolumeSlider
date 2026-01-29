@@ -1,0 +1,13 @@
+{
+  "extensionName": { "message": "Slider volume Audible WebPlayer" },
+  "extensionDescription": {
+    "message": "Menambahkan slider volume (0–100) ke Audible Web Player dan memperbarui audio.volume."
+  },
+  "volume_aria": { "message": "Volume" },
+  "volume_label": {
+    "message": "Volume $PERCENT$%",
+    "placeholders": {
+      "percent": { "content": "$1", "example": "50" }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "extensionName": { "message": "Control de volumen de Audible WebPlayer" },
+  "extensionDescription": { "message": "Agrega un control deslizante de volumen (0–100) al reproductor web de Audible y actualiza audio.volume." },
+  "volume_aria": { "message": "Volumen" },
+  "volume_label": {
+    "message": "Volumen $PERCENT$%",
+    "placeholders": {
+      "percent": { "content": "$1", "example": "50" }
+    }
+  }
+}

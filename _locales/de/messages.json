@@ -1,0 +1,11 @@
+{
+  "extensionName": { "message": "Audible WebPlayer Lautstärkeregler" },
+  "extensionDescription": { "message": "Fügt dem Audible Web Player einen Lautstärkeregler (0–100) hinzu und aktualisiert audio.volume." },
+  "volume_aria": { "message": "Lautstärke" },
+  "volume_label": {
+    "message": "Lautstärke $PERCENT$%",
+    "placeholders": {
+      "percent": { "content": "$1", "example": "50" }
+    }
+  }
+}

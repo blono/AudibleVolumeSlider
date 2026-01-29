@@ -1,0 +1,64 @@
+#pp-audible-volume-row {
+  margin-top: 6px;
+}
+
+#pp-audible-volume-bar {
+  margin: auto 17px;
+  position: relative;
+  overflow: visible;
+  width: 305px;
+
+  /* bar 高さを CSS 変数で管理（thumb の中央合わせに使う） */
+  --pp-bar-height: 18px;
+  height: var(--pp-bar-height);
+
+  background: rgba(255, 255, 255, 0.18);
+}
+
+#pp-audible-volume-progress {
+  position: absolute;
+  left: 0;
+  top: 8px;
+  height: 2px;
+  width: 100%;
+  border-radius: inherit;
+  background: rgba(255, 165, 0, 0.9);
+}
+
+/* range を見えるようにする（thumb を表示したい） */
+#pp-audible-volume-slider {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: var(--pp-bar-height);
+
+  opacity: 1;
+  background: transparent;
+  cursor: pointer;
+
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+#pp-audible-volume-slider::-webkit-slider-runnable-track {
+  height: var(--pp-bar-height);
+  background: transparent; /* トラックは透明にして下の bar を見せる */
+}
+
+#pp-audible-volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  box-shadow: -1px 0 2px 0 rgba(0,0,0,.5);
+  width: 9px;
+  height: 9px;
+  border-radius: 9px;
+  background: #f7991c;
+  border: 0 solid 0;
+  margin-top: calc((var(--pp-bar-height) - 9px) / 2);
+}
+
+#pp-audible-volume-label {
+  margin-top: 4px;
+  font-size: 12px;
+  opacity: 0.9;
+  text-align: center;
+}

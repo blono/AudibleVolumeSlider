@@ -1,0 +1,11 @@
+{
+  "extensionName": { "message": "Audible 网页播放器音量滑杆" },
+  "extensionDescription": { "message": "在 Audible 网页播放器中添加音量滑杆（0–100），并更新 audio.volume。" },
+  "volume_aria": { "message": "音量" },
+  "volume_label": {
+    "message": "音量 $PERCENT$%",
+    "placeholders": {
+      "percent": { "content": "$1", "example": "50" }
+    }
+  }
+}
